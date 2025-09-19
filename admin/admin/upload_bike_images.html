@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Bike Images</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .bike-upload {
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .bike-upload label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .bike-upload input {
+            margin-bottom: 10px;
+        }
+        button {
+            background-color: #ff6b00;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #e65c00;
+        }
+    </style>
+</head>
+<body>
+    <h1>Upload Bike Images</h1>
+    <p>Please upload images for each bike. The images should be in JPG format.</p>
+    
+    <form action="process_image_upload.php" method="post" enctype="multipart/form-data">
+        <div class="bike-upload">
+            <h3>Mountain Bikes</h3>
+            <div>
+                <label for="trek_mountain_pro">Trek Mountain Pro:</label>
+                <input type="file" name="trek_mountain_pro" accept="image/jpeg">
+            </div>
+            <div>
+                <label for="giant_talon">Giant Talon:</label>
+                <input type="file" name="giant_talon" accept="image/jpeg">
+            </div>
+            <div>
+                <label for="specialized_rockhopper">Specialized Rockhopper:</label>
+                <input type="file" name="specialized_rockhopper" accept="image/jpeg">
+            </div>
+            <div>
+                <label for="cannondale_trail">Cannondale Trail:</label>
+                <input type="file" name="cannondale_trail" accept="image/jpeg">
+            </div>
+        </div>
+
+        <div class="bike-upload">
+            <h3>Hybrid/Commuter Bikes</h3>
+            <div>
+                <label for="trek_fx_2">Trek FX 2:</label>
+                <input type="file" name="trek_fx_2" accept="image/jpeg">
+            </div>
+            <div>
+                <label for="giant_escape">Giant Escape:</label>
+                <input type="file" name="giant_escape" accept="image/jpeg">
+            </div>
+            <div>
+                <label for="specialized_crosstrail">Specialized Crosstrail:</label>
+                <input type="file" name="specialized_crosstrail" accept="image/jpeg">
+            </div>
+            <div>
+                <label for="cannondale_quick">Cannondale Quick:</label>
+                <input type="file" name="cannondale_quick" accept="image/jpeg">
+            </div>
+        </div>
+
+        <div class="bike-upload">
+            <h3>Road Bikes</h3>
+            <div>
+                <label for="trek_domane">Trek Domane:</label>
+                <input type="file" name="trek_domane" accept="image/jpeg">
+            </div>
+            <div>
+                <label for="giant_defy">Giant Defy:</label>
+                <input type="file" name="giant_defy" accept="image/jpeg">
+            </div>
+            <div>
+                <label for="specialized_allez">Specialized Allez:</label>
+                <input type="file" name="specialized_allez" accept="image/jpeg">
+            </div>
+            <div>
+                <label for="cannondale_synapse">Cannondale Synapse:</label>
+                <input type="file" name="cannondale_synapse" accept="image/jpeg">
+            </div>
+        </div>
+
+        <div class="bike-upload">
+            <h3>Racing Bikes</h3>
+            <div>
+                <label for="trek_madone">Trek Madone:</label>
+                <input type="file" name="trek_madone" accept="image/jpeg">
+            </div>
+            <div>
+                <label for="giant_tcr">Giant TCR:</label>
+                <input type="file" name="giant_tcr" accept="image/jpeg">
+            </div>
+            <div>
+                <label for="specialized_tarmac">Specialized Tarmac:</label>
+                <input type="file" name="specialized_tarmac" accept="image/jpeg">
+            </div>
+        </div>
+
+        <button type="submit">Upload Images</button>
+    </form>
+</body>
+</html> 
